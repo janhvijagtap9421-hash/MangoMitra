@@ -263,10 +263,10 @@ Streptocycline is intentionally excluded from all recommendations because it is 
 
 ---
 
-## Credits and license
+## Credits and copyright
 
 - Photography is sourced from Wikimedia Commons under Creative Commons licenses. Full attribution is in [`assets/images/CREDITS.md`](assets/images/CREDITS.md).
 - Typefaces: [Outfit](https://fonts.google.com/specimen/Outfit) and [Mukta](https://fonts.google.com/specimen/Mukta), both under the SIL Open Font License.
 - Icons: [Ionicons](https://ionic.io/ionicons) (MIT).
 
-The source code is released under the [MIT License](LICENSE), © 2026 Janhvi Jagtap. The photographs and typefaces listed above keep their own licenses.
+Copyright © 2026 Janhvi Jagtap. All rights reserved. The photographs, typefaces and icons listed above keep their own licenses.
