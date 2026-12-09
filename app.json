@@ -1,25 +1,68 @@
 {
   "expo": {
-    "name": "mangomitra",
+    "name": "MangoMitra",
     "slug": "mangomitra",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "scheme": "mangomitra",
+    "orientation": "default",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mangomitra.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "MangoMitra uses the camera to photograph mango leaves for disease detection.",
+        "NSPhotoLibraryUsageDescription": "MangoMitra needs access to your photos to analyse mango leaf images."
+      }
     },
     "android": {
+      "package": "com.mangomitra.app",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0F5B2E",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "versionCode": 1
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-font",
+      "expo-image",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "resizeMode": "contain",
+          "backgroundColor": "#0F5B2E"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "MangoMitra needs access to your photos to analyse mango leaf images.",
+          "cameraPermission": "MangoMitra uses the camera to photograph mango leaves for disease detection.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "bc58e8d7-98c0-413d-b32f-37f1629c4e5b"
+      }
+    },
+    "owner": "kmali"
   }
 }
