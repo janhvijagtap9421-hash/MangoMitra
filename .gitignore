@@ -39,3 +39,27 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# build outputs and signing credentials (never commit; APKs go in GitHub Releases)
+*.apk
+*.aab
+*.ipa
+*.keystore
+credentials.json
+
+# editor and local tool settings
+.idea/
+.claude/settings.local.json
+
+# AI assistant guides (kept local, not published)
+CLAUDE.md
+AGENTS.md
