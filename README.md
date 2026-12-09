@@ -80,7 +80,7 @@ All of it works in English, Marathi and Hindi, and it keeps working offline in t
 ### Installation
 
 ```bash
-git clone <repository-url> MangoMitra
+git clone https://github.com/janhvijagtap9421-hash/MangoMitra.git
 cd MangoMitra
 npm install
 ```
